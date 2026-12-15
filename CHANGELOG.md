@@ -1,6 +1,12 @@
 CHANGELOG
 =========
 
+3.1.0
+-----
+
+* added support for PHP 8.4 and 8.5
+* dropped support for PHP < 8.0
+
 2.1.0
 -----
 
